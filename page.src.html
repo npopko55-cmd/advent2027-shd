@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новогодний адвент от Шагай дома · 21–31 декабря</title>
+<!-- ПРЕВЬЮ: закрыто от индексации -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@900&family=Unbounded:wght@500&family=Sofia+Sans+Extra+Condensed:ital,wght@1,800;1,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v={{V}}">
+</head>
+<body>
+<div class="adv" data-metrika="94057307">
+
+<!-- ============ 1. ПЕРВЫЙ ЭКРАН: телевизор + новогодний визуал, справа инфа ============ -->
+<section class="hero" id="top">
+  <div class="hero__panel" aria-hidden="true"></div>
+  <div class="wrap hero__grid">
+    <div class="hero__stage">
+      <img class="deco deco--garland" src="{{IMG_GARLAND}}" alt="" aria-hidden="true">
+      <div class="tv">
+        <div class="tv__ant" aria-hidden="true"><i></i><i></i></div>
+        <div class="tv__body">
+          <div class="tv__screen">
+            <video class="tv__video" src="https://static.tildacdn.com/vide3733-3432-4431-a462-343466343031/12-2.mp4" poster="assets/poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Видео с главной walk-walk.ru"></video>
+            <span class="tv__glass" aria-hidden="true"></span>
+          </div>
+          <div class="tv__side" aria-hidden="true"><span class="tv__knob"></span><span class="tv__knob tv__knob--s"></span><span class="tv__grill"><i></i><i></i><i></i><i></i><i></i></span></div>
+        </div>
+        <div class="tv__legs" aria-hidden="true"><i></i><i></i></div>
+        <img class="deco deco--bow" src="{{IMG_BOW}}" alt="" aria-hidden="true">
+      </div>
+      <img class="deco deco--tree" src="{{IMG_TREE}}" alt="" aria-hidden="true">
+      <img class="deco deco--gift" src="{{IMG_GIFT}}" alt="" aria-hidden="true">
+      <img class="deco deco--bolt" src="{{IMG_BOLT}}" alt="" aria-hidden="true">
+      <span class="flake flake--1" aria-hidden="true">{{FLAKE}}</span>
+      <span class="flake flake--2" aria-hidden="true">{{FLAKE}}</span>
+      <span class="flake flake--3" aria-hidden="true">{{FLAKE}}</span>
+      <span class="flake flake--4" aria-hidden="true">{{FLAKE}}</span>
+    </div>
+
+    <div class="hero__head">
+      {{LOGO}}
+      <h1 class="hero__title">Новогодний адвент <span>от&nbsp;Шагай дома</span></h1>
+      <p class="pill">Даты: 21–31&nbsp;декабря</p>
+    </div>
+    <div class="hero__list">
+      <p class="hero__k">Что внутри:</p>
+      <ul class="inside">
+        <li><i>{{IC_STEPS}}</i>Тренировки под новогодние хиты!</li>
+        <li><i>{{IC_SACK}}</i>Лучшие тренировки за&nbsp;2026</li>
+        <li><i>{{IC_CREATIVE}}</i>Простые творческие задания, чтобы удивить близких</li>
+        <li><i>{{IC_HOLIDAY}}</i>Подборки новогодних покупок, рецептов, игр для всей семьи</li>
+        <li><i>{{IC_CHAT}}</i>Тёплый круг общения в&nbsp;чате</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="tape" aria-hidden="true"><span>{{TAPE}}</span></div>
+
+<!-- ============ 2. АДВЕНТ-КАЛЕНДАРЬ 21–31: коробка с окошками ============ -->
+<section class="cal" id="kalendar" aria-label="Адвент-календарь 21–31 декабря">
+  <div class="wrap">
+    <div class="advbox">
+      <img class="advbox__garland" src="{{IMG_GARLAND}}" alt="" aria-hidden="true">
+      <img class="advbox__bolt" src="{{IMG_BOLT}}" alt="" aria-hidden="true">
+      <ol class="advbox__grid">{{CAL}}</ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. АДВЕНТ ПОНРАВИТСЯ ТЕМ, КТО ============ -->
+<section class="fans">
+  <div class="wrap">
+    <div class="fans__card">
+      <h2 class="h2">Адвент понравится тем, кто:</h2>
+      <ul class="fans__list">
+        <li><img src="{{IC_MUSIC}}" alt="" width="64" height="64">любит музыку, движение и&nbsp;сюрпризы</li>
+        <li><img src="{{IC_ROCKET}}" alt="" width="64" height="64">хочет ворваться в&nbsp;Новый год с&nbsp;лёгкостью и&nbsp;бодростью</li>
+        <li><img src="{{IC_MAGIC}}" alt="" width="64" height="64">хочет почувствовать Новогоднее настроение</li>
+        <li><img src="{{IC_CHATY}}" alt="" width="64" height="64">ценит тёплую и&nbsp;дружескую атмосферу</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. ЦЕНЫ: строками, всё видно сразу ============ -->
+<section class="prices" id="ceny">
+  <div class="wrap">
+    <div class="prices__card">
+      <img class="deco deco--pgift" src="{{IMG_GIFT}}" alt="" aria-hidden="true">
+      <img class="deco deco--pbow" src="{{IMG_BOW}}" alt="" aria-hidden="true">
+      <div class="prices__panel">
+        <ul class="rows">{{ROWS}}</ul>
+        <div class="prices__foot">
+          <button type="button" class="link-u pay-open" data-id="installment" data-title="Доступна рассрочка на&nbsp;6&nbsp;платежей" data-widget="" data-sid="">Доступна рассрочка на&nbsp;6&nbsp;платежей</button>
+          <button type="button" class="btn btn--line pay-open" data-id="member390" data-title="Адвент за&nbsp;390&nbsp;₽" data-widget="" data-sid="">У&nbsp;меня есть абонемент и&nbsp;я&nbsp;хочу присоединиться к&nbsp;Адвенту за&nbsp;390&nbsp;₽</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- попап «полный доступ в клуб» — как блок на walk-walk.ru (#1901267) -->
+<div class="dlg" id="clubDlg" role="dialog" aria-modal="true" aria-label="Полный доступ в клуб «Шагай дома»" hidden>
+  <div class="dlg__win dlg__win--club" tabindex="-1">
+    <button class="dlg__x" type="button" aria-label="Закрыть">✕</button>
+    <div class="club">
+      <div class="club__c club__c--wide"><b class="club__n">400+</b><span>шагательных тренировок и&nbsp;25&nbsp;программ</span></div>
+      <div class="club__c"><b class="club__n">60</b><span>рецептов полезной еды и&nbsp;вебинары про здоровье</span></div>
+      <div class="club__c"><b class="club__n">30</b><span>тренировок для здоровья спины и&nbsp;растяжки</span></div>
+      <div class="club__c club__c--wide club__c--dark">
+        <p class="club__k">Также включено:</p>
+        <div class="club__inc">
+          <p><b>План недели</b>расписание тренировок на&nbsp;каждый день</p>
+          <p><b>Шагай.FM</b>нон-стоп фитнес-эфир с&nbsp;тренером</p>
+          <p><b>Чат</b>участников и&nbsp;поддержка куратора</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- окно оплаты: виджет GetCourse; где виджета нет — заглушка -->
+<div class="dlg" id="payDlg" role="dialog" aria-modal="true" aria-labelledby="payDlgT" hidden>
+  <div class="dlg__win dlg__win--pay" tabindex="-1">
+    <div class="dlg__head"><p class="dlg__t" id="payDlgT"></p><button class="dlg__x dlg__x--in" type="button" aria-label="Закрыть">✕</button></div>
+    <div class="dlg__body">
+      <p class="dlg__stub" id="payStub" hidden>Форма оплаты скоро появится здесь. А&nbsp;пока напиши в&nbsp;отдел заботы: <a href="tel:+79990668100" class="nw">+7&nbsp;(999)&nbsp;066-81-00</a>.</p>
+      <p class="dlg__stub" id="payFail" hidden>Форма оплаты не&nbsp;загрузилась. Обнови страницу. Если не&nbsp;поможет, позвони или напиши в&nbsp;отдел заботы: <a href="tel:+79990668100" class="nw">+7&nbsp;(999)&nbsp;066-81-00</a>.</p>
+      <div class="pay" id="payBox"></div>
+    </div>
+  </div>
+</div>
+
+{{FOOTER}}
+</div>
+<script src="script.js?v={{V}}"></script>
+</body>
+</html>
